@@ -624,8 +624,13 @@ ul {
     padding: 20px 0 100px;
 }
 
+/* The deck runs wider than the site container so slide text stays readable */
+.deck-section .container {
+    max-width: 1750px;
+}
+
 .deck {
-    max-width: 1100px;
+    max-width: 1650px;
     margin: 0 auto;
 }
 
