@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const deck = document.getElementById('deck');
     if (!deck) return;
 
-    const TOTAL = 20;
+    const TOTAL = 61;
     const pad = (n) => String(n).padStart(2, '0');
     const slideSrc = (n) => `images/rear-wing-presentation/slide-${pad(n)}.jpg`;
     const thumbSrc = (n) => `images/rear-wing-presentation/thumbs/slide-${pad(n)}.jpg`;
